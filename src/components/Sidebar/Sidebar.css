@@ -1,0 +1,317 @@
+/* Sidebar Container - Figma White Design */
+.sidebar {
+  width: var(--sidebar-width);
+  height: 100vh;
+  background: #FFFFFF;
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 100;
+  transition: transform 0.25s ease-in-out;
+}
+
+[data-theme='dark'] .sidebar {
+  background: #130F26;
+  border-right-color: rgba(255, 255, 255, 0.08);
+}
+
+/* Logo - Figma: white bg, panel toggle icon */
+.sidebar-logo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--sp-20);
+  height: var(--header-height);
+  /* 56px */
+  border-bottom: 1px solid var(--border-light);
+}
+
+.sidebar-logo-group {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-10);
+}
+
+.sidebar-logo-icon {
+  width: 28px;
+  height: 28px;
+  border-radius: var(--radius-6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.sidebar-logo-text {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.sidebar-toggle-btn {
+  color: var(--text-secondary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  border-radius: var(--radius-4);
+  transition: background var(--ease-fast);
+}
+
+.sidebar-toggle-btn:hover {
+  background: var(--border-light);
+}
+
+/* Navigation - spacing matching Figma */
+.sidebar-nav {
+  flex: 1;
+  padding: var(--sp-16) var(--sp-12);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-4);
+  overflow-y: auto;
+}
+
+/* Nav Item - Figma styling: active capsule blue #5E76F6 */
+.sidebar-nav-item {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-12);
+  padding: 10px 14px;
+  border-radius: var(--radius-8);
+  color: var(--text-secondary);
+  font-size: 13px;
+  font-weight: 500;
+  transition: all var(--ease-fast);
+  text-decoration: none;
+}
+
+.sidebar-nav-item:hover {
+  background: var(--border-light);
+  color: var(--text-primary);
+}
+
+.sidebar-nav-item.active {
+  background: linear-gradient(239.27deg, #8BA6FF -27.06%, #3762EE 83.4%);
+
+  color: #FFFFFF;
+}
+
+.sidebar-nav-icon {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.sidebar-nav-item.active .sidebar-nav-icon {
+  color: #FFFFFF;
+}
+
+.sidebar-nav-label {
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  font-family: 'Montserrat';
+  font-weight: 500;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0px;
+
+}
+
+/* Footer & User Card - Figma styling */
+.sidebar-footer {
+  padding: var(--sp-16);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-12);
+  border-top: 1px solid var(--border-light);
+}
+
+.sidebar-user-card {
+  background: #F4F5F8;
+  border-radius: 8px;
+  padding: var(--sp-12);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-8);
+}
+
+[data-theme='dark'] .sidebar-user-card {
+  background: #1B1838;
+}
+
+.sidebar-user-card-top {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-8);
+}
+
+.sidebar-user-avatar-wrapper {
+  position: relative;
+  width: 46px;
+  height: 46px;
+  flex-shrink: 0;
+}
+
+.sidebar-user-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.sidebar-user-status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 8px;
+  height: 8px;
+  background: #10B981;
+  border: 1.5px solid #F3F4F6;
+  border-radius: 50%;
+}
+
+[data-theme='dark'] .sidebar-user-status-dot {
+  border-color: #1B1838;
+}
+
+.sidebar-user-meta {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.sidebar-user-name {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+  color: var(--text-primary);
+}
+
+[data-theme='dark'] .sidebar-user-name {
+  color: #FFFFFF;
+}
+
+.sidebar-user-role {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  color: var(--text-muted);
+}
+
+[data-theme='dark'] .sidebar-user-role {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.sidebar-logout-btn {
+  background-color: #E1E7F1;
+  width: 32.55px;
+  height: 32.55px;
+  border-radius: 4px;
+  padding: 6px;
+  gap: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6B7280;
+
+}
+
+[data-theme='dark'] .sidebar-logout-btn {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.sidebar-logout-btn:hover {
+  background: rgba(0, 0, 0, 0.05);
+  color: var(--danger);
+}
+
+.sidebar-user-email-row {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  padding-top: 6px;
+}
+
+[data-theme='dark'] .sidebar-user-email-row {
+  border-top-color: rgba(255, 255, 255, 0.06);
+}
+
+.email-label {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  color: #727273;
+}
+
+.email-value {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+  color: #44424D;
+  word-break: break-all;
+}
+
+[data-theme='dark'] .email-value {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+/* Theme segment control switch - Figma pill style */
+.theme-switcher-pill {
+  width: 230px;
+  height: 49px;
+  border-radius: 67px;
+  padding: 4px;
+  background: #F4F5F8;
+  display: flex;
+}
+
+[data-theme='dark'] .theme-switcher-pill {
+  background: #1B1838;
+}
+
+.theme-switcher-btn {
+  width: 113px;
+
+  height: 41px;
+
+  border-radius: 64px;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 17px 10px 17px;
+  transition: all var(--ease-fast);
+}
+
+[data-theme='dark'] .theme-switcher-btn {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.theme-switcher-btn.active {
+  background: #FFFFFF;
+  color: #111827;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+[data-theme='dark'] .theme-switcher-btn.active {
+  background: #25214F;
+  color: #FFFFFF;
+}
+
+/* absolute overlay show hide rules */
+.sidebar.sidebar-hidden {
+  transform: translateX(-100%);
+}
+
+.sidebar.sidebar-visible {
+  transform: translateX(0);
+}

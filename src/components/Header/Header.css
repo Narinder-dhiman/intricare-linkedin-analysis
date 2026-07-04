@@ -1,0 +1,144 @@
+/* Header - Figma White Floating Design */
+.header {
+  height: 62px;
+  background: var(--header-bg);
+  /* #FFFFFF */
+  border: 1px solid var(--header-border);
+  border-radius: 8px;
+  /* Matches Figma border-radius */
+  margin: 16px 24px 0 24px;
+  /* Floating margins on top/left/right */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 var(--sp-24);
+  box-shadow: 0 4px 24px 0 rgba(34, 41, 47, 0.05);
+  /* Figma-style drop shadow */
+  position: relative;
+  z-index: 50;
+}
+
+/* Breadcrumb */
+.header-left {
+  display: flex;
+  align-items: center;
+}
+
+.header-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  font-size: 13px;
+}
+
+.breadcrumb-link {
+  color: #3666EE;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+  cursor: pointer;
+}
+
+.breadcrumb-link:hover {
+  text-decoration: underline;
+}
+
+.breadcrumb-sep {
+  color: #5E5873;
+}
+
+.breadcrumb-page {
+  color: var(--text-secondary);
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+
+}
+
+/* Right Actions - John Doe User info next to avatar */
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-10);
+}
+
+.header-user-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  line-height: 1.2;
+}
+
+.header-user-name {
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 21px;
+  letter-spacing: 0px;
+  color: var(--text-primary);
+}
+
+.header-user-role {
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 18px;
+  letter-spacing: 0px;
+  color: var(--text-muted);
+}
+
+.header-user-avatar-wrapper {
+  position: relative;
+  width: 38px;
+  height: 38px;
+}
+
+.header-user-avatar {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.header-user-status-dot {
+  position: absolute;
+  bottom: 0;
+  right: 0;
+  width: 11px;
+  height: 11px;
+  background: #10B981;
+  border: 1px solid var(--header-bg);
+  border-radius: 50%;
+}
+
+.header-sidebar-toggle-btn {
+  display: none;
+}
+
+@media (max-width: 992px) {
+  .header-sidebar-toggle-btn {
+    display: flex;
+  }
+}
+
+@media (max-width: 576px) {
+  .header-user-meta {
+    display: none !important;
+  }
+  .header {
+    margin: 10px 12px 0 12px !important;
+    padding: 0 12px !important;
+  }
+  .header-breadcrumb {
+    max-width: 260px;
+    min-width: 0;
+  }
+  .breadcrumb-page {
+    max-width: 130px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+    vertical-align: middle;
+  }
+}

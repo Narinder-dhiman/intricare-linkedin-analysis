@@ -1,0 +1,36 @@
+/* Empty State - Figma: Centered illustration directly on background */
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - var(--header-height) - var(--sp-24) * 2);
+  padding: var(--sp-24);
+}
+
+.empty-state-card {
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+.empty-illustration {
+  margin-bottom: var(--sp-24);
+  display: flex;
+  justify-content: center;
+}
+
+/* Title - Figma: 16px, weight 600, #111827 */
+.empty-title {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: var(--sp-8);
+}
+
+/* Description - Figma: 13px, #6B7280 */
+.empty-desc {
+  font-size: 13px;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  margin-bottom: var(--sp-24);
+}

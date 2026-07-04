@@ -1,0 +1,6 @@
+/* StatsPage Stylesheet - Reuses AdvancedWorkflowPage.css for the main dashboard dashboard layout */
+.stats-page-container {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-20);
+}
